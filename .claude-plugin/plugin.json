@@ -1,0 +1,21 @@
+{
+  "name": "sidenote",
+  "displayName": "SideNote",
+  "version": "0.1.0",
+  "description": "Share Markdown as a SideNote link, and read, edit and comment on your SideNote documents.",
+  "author": {
+    "name": "SideNote",
+    "url": "https://sidenote.md"
+  },
+  "homepage": "https://sidenote.md/agents.html",
+  "privacyPolicyUrl": "https://sidenote.md/privacy",
+  "repository": "https://github.com/sidenote-md/agent-plugin",
+  "license": "Proprietary",
+  "keywords": [
+    "markdown",
+    "share",
+    "documents",
+    "comments"
+  ],
+  "icon": "./assets/icon.png"
+}

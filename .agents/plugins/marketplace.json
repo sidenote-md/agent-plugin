@@ -1,0 +1,19 @@
+{
+  "name": "sidenote",
+  "interface": {
+    "displayName": "SideNote"
+  },
+  "plugins": [
+    {
+      "name": "sidenote",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/sidenote-md/agent-plugin.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

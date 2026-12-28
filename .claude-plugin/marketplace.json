@@ -1,0 +1,6 @@
+{
+  "name": "sidenote",
+  "description": "SideNote's plugin for Claude Code: share Markdown as a link.",
+  "owner": { "name": "SideNote", "url": "https://sidenote.md" },
+  "plugins": [{ "name": "sidenote", "source": "./", "category": "productivity" }]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sidenote": {
+      "type": "http",
+      "url": "https://sidenote.md/mcp"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sidenote",
+  "version": "0.1.0",
+  "description": "Share Markdown as a SideNote link, and read, edit and comment on your SideNote documents.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SideNote",
+        "shortDescription": "Share Markdown as a link",
+        "longDescription": "Ask for a shareable link to a Markdown file and get one back. People open it in the browser, comment in the margin and edit it together. Connect your SideNote account and the agent can also find, read, edit and comment on your documents.",
+        "developerName": "SideNote",
+        "category": "Productivity",
+        "websiteURL": "https://sidenote.md",
+        "supportURL": "https://sidenote.md/agents.html",
+        "privacyPolicyURL": "https://sidenote.md/privacy",
+        "termsOfServiceURL": "https://sidenote.md/terms",
+        "defaultPrompt": "Get me a shareable link for README.md",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}
