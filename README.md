@@ -37,10 +37,14 @@ codex plugin add sidenote@sidenote
 
 To connect your account, run `codex mcp login sidenote`. Skip it to share as a guest.
 
-### Skill only
+### Cursor and other agents
 
-Copy `skills/share` to `~/.claude/skills/share` (Claude Code) or `~/.codex/skills/share` (Codex). The agent then
-shares as a guest.
+```sh
+npx skills add sidenote-md/agent-plugin
+```
+
+This installs only the `share` skill, in the agents you pick. The agent then shares as a guest, unless you also connect
+the MCP server at `https://sidenote.md/mcp`.
 
 ## Files
 
